@@ -80,7 +80,7 @@ Sobrevive en un mundo de fantasía moldeado por tu propia imaginación y recuerd
 
 ### Opción 1: jugar en el navegador
 
-Juega directamente desde la página del juego en itch.io (agrega aquí tu enlace). Haz clic dentro del recuadro para que empiece el audio.
+Juega directamente desde la página del juego en itch.io https://miguel325.itch.io/remfazj . Haz clic dentro del recuadro para que empiece el audio.
 
 ### Opción 2: abrir el proyecto en Godot
 
