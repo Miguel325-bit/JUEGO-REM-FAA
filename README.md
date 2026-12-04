@@ -73,4 +73,8 @@ Sprites/    Images for the player, enemies, backgrounds, menu and objects
 
 ## Credits
 
-Add the team members' names here, along with credits for any third-party assets you used (for example, tilesets).
+Assets & Resources
+
+Rocky Roads Asset Pack by Essssam — Tilesets, sprites, and other visual assets.
+
+Special thanks to Essssam for providing these assets and helping bring the world of R.E.M. to life.
