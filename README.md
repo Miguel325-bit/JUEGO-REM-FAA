@@ -36,7 +36,7 @@ Survive a fantasy world shaped by your own imagination and memories, where you m
 
 ### Option 1: Play in your browser
 
-Play directly from the game's itch.io page (add your link here). Click inside the game window so the audio can start.
+Play directly from the game's itch.io page https://miguel325.itch.io/remfazj . Click inside the game window so the audio can start.
 
 ### Option 2: Open the project in Godot
 
