@@ -6,10 +6,54 @@ Juego de plataformas 2D hecho con **Godot 4**.
 
 ## Historia
 
+Iniciar sesión
+Registrarse gratis
+traducelo al ingles:
+R.E.M. es un juego de plataformas 2D hecho en Godot 4. Despierta en El Más Allá, esquiva peligros y enfréntate al jefe final.
+
+R.E.M. is a 2D platformer made in Godot 4. Wake up in the Afterlife, dodge dangers, and face the final boss.
+
+
+Inicia sesión para recibir ayuda más personalizada con redacción, reescritura y traducción.
+
+
+Iniciar sesión
+
+Regístrate gratis
+yo quiero darle creditos a esta pagina que me ayudo con los tileset, sprites, etc:
+https://essssam.itch.io/rocky-roads/devlog/852404/rocky-roads-godot-43-project-now-available
+
+¡Claro! Puedes añadir una sección de créditos en tu juego o en la página de itch.io de R.E.M.
+
+Te recomiendo este texto en inglés:
+
+Redacción
+
+
+Assets & Resources
+
+Rocky Roads Asset Pack by Essssam — Tilesets, sprites, and other visual assets.
+Special thanks to Essssam for providing these assets and helping bring the world of R.E.M. to life.
+
+El enlace corresponde al creador del pack Rocky Roads, descrito como un paquete de recursos para juegos de plataformas. 
+
+Rocky Roads Asset Pack by Essssam
+
+Así das crédito al creador de una manera clara y profesional. ¡Queda muy bien en los créditos de un videojuego!
+
+
 Edgar is a high school student with an extreme case of laziness. On an ordinary stormy afternoon, his teacher gives the class a free period. Taking advantage of the opportunity, our protagonist falls asleep at his desk. Little did Edgar know that he was about to experience one of the most vivid events of his life.
 
 Survive a fantasy world shaped by your own imagination and memories, where you must find a way to wake up. Dodge enemies and fight your way through the different environments your mind creates... or does it? Discover chests and collect items that will help you uncover the secrets of this world, as fantastical as it is dangerous. Stay sharp, because you wouldn't want to be trapped here forever...
 
+¿Quieres que traduzca este texto al español, que lo corrija y mejore en inglés o que lo adapte como descripción de tu videojuego R.E.M. para itch.io?
+
+
+a español
+
+Edgar es un estudiante de secundaria con un caso extremo de pereza. Una tarde cualquiera de tormenta, su profesor le concede a la clase una hora libre. Aprovechando la oportunidad, nuestro protagonista se queda dormido sobre su pupitre. Lo que Edgar no sabía era que estaba a punto de vivir uno de los acontecimientos más vívidos de su vida.
+
+Sobrevive en un mundo de fantasía moldeado por tu propia imaginación y recuerdos, donde tendrás que encontrar la manera de despertar. Esquiva enemigos y lucha a través de los diferentes escenarios que crea tu mente... ¿o quizá no? Descubre cofres y recoge objetos que te ayudarán a desentrañar los secretos de este mundo, tan fantástico como peligroso. Mantente alerta, porque no querrás quedarte atrapado aquí para siempre...
 ## Cómo se juega
 
 | Acción | Tecla |
@@ -73,4 +117,5 @@ Sprites/    Imágenes del jugador, enemigos, fondos, menú y objetos
 
 ## Créditos
 
-Agrega aquí los nombres del equipo, y los créditos de los recursos de terceros que uses (por ejemplo, los tilesets).
+yo quiero darle creditos a esta pagina que me ayudo con los tileset, sprites, etc:
+https://essssam.itch.io/rocky-roads/devlog/852404/rocky-roads-godot-43-project-now-available
