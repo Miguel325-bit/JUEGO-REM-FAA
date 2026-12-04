@@ -119,3 +119,4 @@ Sprites/    Imágenes del jugador, enemigos, fondos, menú y objetos
 
 yo quiero darle creditos a esta pagina que me ayudo con los tileset, sprites, etc:
 https://essssam.itch.io/rocky-roads/devlog/852404/rocky-roads-godot-43-project-now-available
+<img width="1280" height="800" alt="WhatsApp Image 2026-12-04 at 18 36 06" src="https://github.com/user-attachments/assets/0ad4e812-c169-4c5e-b063-cb73beb95bc8" />
