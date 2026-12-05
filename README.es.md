@@ -1,4 +1,3 @@
-<img width="1280" height="800" alt="WhatsApp Image 2026-12-04 at 18 38 04" src="https://github.com/user-attachments/assets/2e5a609d-fd14-48d5-8732-b262e29e12c9" />
 # R.E.M.
 
 Juego de plataformas 2D hecho con **Godot 4**.
