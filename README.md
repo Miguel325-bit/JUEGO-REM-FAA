@@ -78,3 +78,10 @@ Assets & Resources
 Rocky Roads Asset Pack by Essssam — Tilesets, sprites, and other visual assets.
 
 Special thanks to Essssam for providing these assets and helping bring the world of R.E.M. to life.
+
+images to play:
+
+<img width="1280" height="800" alt="WhatsApp Image 2026-12-04 at 18 36 06" src="https://github.com/user-attachments/assets/1bd2aea4-0efc-466f-9536-17c873ba1bc2" />
+
+<img width="1280" height="800" alt="WhatsApp Image 2026-12-04 at 18 38 04" src="https://github.com/user-attachments/assets/582a38db-aa98-4e86-b36c-7a406b14f695" />
+
