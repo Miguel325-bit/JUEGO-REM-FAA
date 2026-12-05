@@ -1,3 +1,4 @@
+<img width="1280" height="800" alt="WhatsApp Image 2026-12-04 at 18 38 04" src="https://github.com/user-attachments/assets/2e5a609d-fd14-48d5-8732-b262e29e12c9" />
 # R.E.M.
 
 Juego de plataformas 2D hecho con **Godot 4**.
@@ -119,4 +120,7 @@ Sprites/    Imágenes del jugador, enemigos, fondos, menú y objetos
 
 yo quiero darle creditos a esta pagina que me ayudo con los tileset, sprites, etc:
 https://essssam.itch.io/rocky-roads/devlog/852404/rocky-roads-godot-43-project-now-available
+IMAGENES DEL JUEGO
+<img width="1280" height="800" alt="WhatsApp Image 2026-12-04 at 18 38 04" src="https://github.com/user-attachments/assets/36a637d3-ffee-4b4c-849b-d74c7886ae1f" />
+
 <img width="1280" height="800" alt="WhatsApp Image 2026-12-04 at 18 36 06" src="https://github.com/user-attachments/assets/0ad4e812-c169-4c5e-b063-cb73beb95bc8" />
