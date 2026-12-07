@@ -71,15 +71,17 @@ Sprites/    Images for the player, enemies, backgrounds, menu and objects
 - Language: GDScript
 - Renderer: GL Compatibility
 
-## Credits
+### Assets & Resources
 
-Assets & Resources
+Special thanks to Essssam for the [Rocky Roads Asset Pack](https://essssam.itch.io/rocky-roads), which helped us bring the world of R.E.M. to life.
 
-Rocky Roads Asset Pack by Essssam — Tilesets, sprites, and other visual assets.
-
-Special thanks to Essssam for providing these assets and helping bring the world of R.E.M. to life.
-
-images to play:
+**Original art by the R.E.M. team:**
+- Menu, logo, buttons, and classroom cutscene
+- Level backgrounds (forest, cave, and final boss)
+- Protagonist sprites and animations, and the boomerang
+- Enemies: Cartuchera, Scissors, Paper, Pencil, Eraser, Jumping Eraser, and Fusion
+- Final boss and all of its attacks
+- Objects and UI elements (crayon, final thank-you screen)
 
 <img width="1280" height="800" alt="WhatsApp Image 2026-12-04 at 18 36 06" src="https://github.com/user-attachments/assets/1bd2aea4-0efc-466f-9536-17c873ba1bc2" />
 
