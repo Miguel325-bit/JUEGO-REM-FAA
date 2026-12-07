@@ -76,12 +76,17 @@ Sprites/    Images for the player, enemies, backgrounds, menu and objects
 Special thanks to Essssam for the [Rocky Roads Asset Pack](https://essssam.itch.io/rocky-roads), which helped us bring the world of R.E.M. to life.
 
 **Original art by the R.E.M. team:**
+Everything listed below was created by us:
 - Menu, logo, buttons, and classroom cutscene
 - Level backgrounds (forest, cave, and final boss)
 - Protagonist sprites and animations, and the boomerang
 - Enemies: Cartuchera, Scissors, Paper, Pencil, Eraser, Jumping Eraser, and Fusion
 - Final boss and all of its attacks
 - Objects and UI elements (crayon, final thank-you screen)
+
+### AI Usage
+
+We used artificial intelligence as support for the code, only in a few parts where we got stuck. The design, art, and ideas of the game are the work of the team.
 
 <img width="1280" height="800" alt="WhatsApp Image 2026-12-04 at 18 36 06" src="https://github.com/user-attachments/assets/1bd2aea4-0efc-466f-9536-17c873ba1bc2" />
 
