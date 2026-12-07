@@ -115,10 +115,22 @@ Sprites/    Imágenes del jugador, enemigos, fondos, menú y objetos
 - Lenguaje: GDScript
 - Renderizador: Compatibilidad (GL Compatibility)
 
-## Créditos
+### Creditos
 
-yo quiero darle creditos a esta pagina que me ayudo con los tileset, sprites, etc:
-https://essssam.itch.io/rocky-roads/devlog/852404/rocky-roads-godot-43-project-now-available
+Agradecimiento especial a Essssam por su [Rocky Roads Asset Pack](https://essssam.itch.io/rocky-roads), que nos ayudó a dar vida al mundo de R.E.M.
+
+**Arte original del equipo R.E.M.:**
+Todo lo siguiente fue creado por nosotros:
+- Menú, logo, botones y cinemática del aula
+- Fondos de los niveles (bosque, cueva y jefe final)
+- Sprites y animaciones del protagonista y el boomerang
+- Enemigos: Cartuchera, Tijeras, Papel, Lápiz, Borrador, Borrador Saltarín y Fusión
+- Jefe final y todos sus ataques
+- Objetos y elementos de interfaz (crayón, pantalla de agradecimiento)
+
+### Uso de IA
+
+Utilizamos inteligencia artificial como apoyo en el código, solo en algunas partes en las que nos quedamos estancados. El diseño, el arte y las ideas del juego son obra del equipo.
 IMAGENES DEL JUEGO
 <img width="1280" height="800" alt="WhatsApp Image 2026-12-04 at 18 38 04" src="https://github.com/user-attachments/assets/36a637d3-ffee-4b4c-849b-d74c7886ae1f" />
 
